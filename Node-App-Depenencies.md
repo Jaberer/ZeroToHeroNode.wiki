@@ -13,3 +13,8 @@ It is imperative to note that any initialization of a "node project" must have a
         "node": "0.12.2"
       },
     }
+We can create one pretty easily using `npm`
+    npm init
+
+to install the dependencies...
+    npm install
