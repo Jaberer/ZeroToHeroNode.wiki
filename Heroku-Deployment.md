@@ -10,3 +10,6 @@ The below ensures scalability
 To use the server in a browser window...
     
     heroku open
+To open the app locally...
+    
+    heroku local web
