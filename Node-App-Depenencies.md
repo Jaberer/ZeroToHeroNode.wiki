@@ -14,7 +14,8 @@ It is imperative to note that any initialization of a "node project" must have a
       },
     }
 We can create one pretty easily using `npm`
-    npm init
 
+    npm init
 to install the dependencies...
+
     npm install
