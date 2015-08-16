@@ -1,2 +1,3 @@
 To track log messages in terminal console...
+
      heroku logs --tail
